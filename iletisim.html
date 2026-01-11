@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>İletişim</title>
+<link rel="stylesheet" href="style.css">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+<header>
+<nav>
+<a href="index.html">Ana Sayfa</a>
+<a href="hakkimizda.html">Hakkımızda</a>
+<a href="menu.html">Menü</a>
+<a href="hizmetler.html">Hizmetler</a>
+<a href="galeri.html">Galeri</a>
+<a href="iletisim.html">İletişim</a>
+<a href="odevler.html">Ödevler</a>
+</nav>
+</header>
+
+<div class="container">
+<h2>İletişim</h2>
+<p>Telefon: 0505 755 55 75</p>
+<p>E-posta:senturkgecedoner@gmail.com</p>
+</div>
+
+<h2>Çalışma Saatleri</h2>
+<p>Her gün 18:00 - 03:00</p>
+
+<p id="durum" style="font-weight: bold; font-size: 18px;"></p>
+<script>
+let saat = new Date().getHours();
+let durum = document.getElementById("durum");
+
+if (saat >= 18 || saat <= 3) {
+    durum.innerHTML = "🟢 Şu an AÇIĞIZ";
+    durum.style.color = "green";
+} else {
+    durum.innerHTML = "🔴 Şu an KAPALI";
+    durum.style.color = "red";
+}
+</script>
+
+
+
+<footer>© 2025 Şentürk Gece Dönercisi</footer>
+</body>
+</html>
